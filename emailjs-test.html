@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>EmailJS test</title>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<pre id="r">running...</pre>
+<script>
+emailjs.send("service_5is62mr","template_ke61f2e",{to_email:"adam@sweetmusicstudio.com",to_name:"Adam",order_id:"TEST-31C10472Y3287630T",total:"4.00",links_html:'<ul><li><a href="https://sweetmusicstudio.com/catalog/audio/tsunami-lament-revisited.mp3">Tsunami Lament Revisited (MP3)</a></li></ul>'},{publicKey:"a3oDRzo1x9SlXhcgP"}).then(x=>document.getElementById('r').textContent='RESULT ok '+x.status+' '+x.text,e=>document.getElementById('r').textContent='RESULT err '+(e.status||'')+' '+(e.text||e));
+</script>
